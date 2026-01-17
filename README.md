@@ -1,16 +1,39 @@
-## Hi there 👋
+👋 Who am I?
 
-<!--
-**HashimO03/HashimO03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ I’m Hashim Tuffaha, a Computer Systems Engineering graduate who loves building things that sit between AI, software, and hardware. I enjoy turning raw data into real systems from deep learning models to robotics and secure web apps.
 
-Here are some ideas to get you started:
+🚧 What I’m currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Improving my ML and computer vision workflows
+
+Exploring real-time robotics + model-based control
+
+Expanding my full-stack Spring Boot skills
+
+Messing with CNN/LSTM/CV pipelines on different datasets
+
+🛠️ Tech & Tools I use
+
+AI / ML
+
+Python · PyTorch · TensorFlow · Scikit-learn · OpenCV
+
+Software / Web
+
+Java · Spring Boot · REST APIs · SQL · Docker
+
+Hardware / Embedded
+
+C/C++ · Arduino · Sensors · Control Systems
+
+Other
+
+Git · Azure/AWS · Fusion360 · Linux
+
+📫 How to reach me
+
+LinkedIn: linkedin.com/in/hashim-tuffaha
+
+Email: hashimtuffaha937@gmail.com
+
+YouTube: youtube.com/@hashim003
